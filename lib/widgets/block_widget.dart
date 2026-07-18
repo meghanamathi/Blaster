@@ -16,7 +16,7 @@ class BlockWidget extends StatelessWidget {
 
       feedback: Material(color: Colors.transparent, child: _buildBlock()),
 
-      childWhenDragging: Opacity(opacity: 0.3, child: _buildBlock()),
+      childWhenDragging: const SizedBox(width: 70, height: 70),
 
       child: _buildBlock(),
     );
@@ -30,8 +30,8 @@ class BlockWidget extends StatelessWidget {
           mainAxisSize: MainAxisSize.min,
           children: row.map((cell) {
             return Container(
-              width: 22,
-              height: 22,
+              width: 28,
+              height: 28,
               margin: const EdgeInsets.all(2),
               decoration: BoxDecoration(
                 color: cell == 1 ? Colors.blue : Colors.transparent,

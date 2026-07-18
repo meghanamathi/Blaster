@@ -99,15 +99,18 @@ class _GameScreenState extends State<GameScreen> {
 
             const SizedBox(height: 20),
 
-            Row(
-              mainAxisAlignment: MainAxisAlignment.spaceEvenly,
-              children: [
-                BlockWidget(block: game.currentBlocks[0], index: 0),
+            SizedBox(
+              height: 120,
+              child: Row(
+                mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+                children: [
+                  BlockWidget(block: game.currentBlocks[0], index: 0),
 
-                BlockWidget(block: game.currentBlocks[1], index: 1),
+                  BlockWidget(block: game.currentBlocks[1], index: 1),
 
-                BlockWidget(block: game.currentBlocks[2], index: 2),
-              ],
+                  BlockWidget(block: game.currentBlocks[2], index: 2),
+                ],
+              ),
             ),
           ],
         ),
